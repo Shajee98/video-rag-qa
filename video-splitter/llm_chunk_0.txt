@@ -1,0 +1,142 @@
+[
+      {
+        "label": "introduction",
+        "start": 0.00,
+        "end": 9.04,
+        "summary": "The podcast begins with a direct question about the host's return to Pakistan after spending almost 30 years abroad."
+      },
+      {
+        "label": "rising_action",
+        "start": 9.04,
+        "end": 15.00,
+        "summary": "The host discusses the reasons behind their decision to return to Pakistan after a long absence, highlighting personal and professional motivations."
+      },
+      {
+        "label": "climax",
+        "start": 15.00,
+        "end": 20.20,
+        "summary": "The host reflects on the challenges of returning to Pakistan after a prolonged absence, considering the political and social climate."
+      },
+      {
+        "label": "falling_action",
+        "start": 20.20,
+        "end": 24.88,
+        "summary": "The host acknowledges the initial questions and expresses their enthusiasm for returning to Pakistan."
+      },
+      {
+        "label": "falling_action",
+        "start": 24.88,
+        "end": 25.88,
+        "summary": "A brief acknowledgement of the initial question."
+      },
+      {
+        "label": "falling_action",
+        "start": 25.88,
+        "end": 28.56,
+        "summary": "The host reiterates their excitement about returning to Pakistan."
+      },
+      {
+        "label": "rising_action",
+        "start": 28.56,
+        "end": 29.56,
+        "summary": "A short affirmation of the host's feelings about being in Pakistan."
+      },
+      {
+        "label": "rising_action",
+        "start": 30.56,
+        "end": 37.56,
+        "summary": "The host explains that their return is driven by both personal and professional factors, referencing the 'one man's garbage is another man's treasure' concept."
+      },
+      {
+        "label": "rising_action",
+        "start": 37.56,
+        "end": 38.56,
+        "summary": "The host briefly mentions the duality of personal and professional motivations."
+      },
+      {
+        "label": "rising_action",
+        "start": 38.56,
+        "end": 43.16,
+        "summary": "The host shares their past experiences, stating they left Pakistan in 1991 and had a challenging time during that period."
+      },
+      {
+        "label": "rising_action",
+        "start": 43.16,
+        "end": 48.96,
+        "summary": "The host recounts their early life in Pakistan, highlighting the difficult circumstances of the time and the reasons for their departure."
+      },
+      {
+        "label": "climax",
+        "start": 48.96,
+        "end": 52.00,
+        "summary": "The host provides the English translation of a key phrase related to Pakistan's situation at the time."
+      },
+      {
+        "label": "climax",
+        "start": 52.00,
+        "end": 56.72,
+        "summary": "The host describes the political and economic conditions in Pakistan when they left in 1991."
+      },
+      {
+        "label": "falling_action",
+        "start": 56.72,
+        "end": 60.48,
+        "summary": "The host elaborates on the critical state of Pakistan during that period and its continued challenges."
+      },
+      {
+        "label": "falling_action",
+        "start": 60.48,
+        "end": 65.44,
+        "summary": "The host reflects on the ongoing difficulties faced by Pakistan and the reasons for people leaving the country."
+      },
+      {
+        "label": "falling_action",
+        "start": 65.44,
+        "end": 71.08,
+        "summary": "The host discusses the concept of 'third world countries' and their cyclical instability."
+      },
+      {
+        "label": "falling_action",
+        "start": 71.08,
+        "end": 73.60,
+        "summary": "The host acknowledges Pakistan's challenges but expresses a belief in its potential for opportunity."
+      },
+      {
+        "label": "falling_action",
+        "start": 73.60,
+        "end": 78.20,
+        "summary": "The host emphasizes the importance of recognizing opportunities within Pakistan despite ongoing challenges."
+      },
+      {
+        "label": "falling_action",
+        "start": 78.20,
+        "end": 84.80,
+        "summary": "The host describes Pakistan as a land of opportunity and highlights the cyclical nature of its stability."
+      },
+      {
+        "label": "falling_action",
+        "start": 84.80,
+        "end": 87.16,
+        "summary": "The host reflects on Pakistan's history and acknowledges past challenges while maintaining a positive outlook."
+      },
+      {
+        "label": "resolution",
+        "start": 87.16,
+        "end": 94.76,
+        "summary": "The host concludes by firmly believing that Pakistan is a land of opportunities for those who have lived abroad and achieved success."
+      },
+      {
+        "label": "resolution",
+        "start": 94.76,
+        "end": 102.16,
+        "summary": "The host reiterates the importance of opportunity for those with international experience returning to Pakistan."
+      },
+      {
+        "label": "resolution",
+        "start": 102.16,
+        "end": 105.36,
+        "summary": "The host shares a personal quote about the difficulty of leaving Pakistan but the impossibility of truly leaving it."
+      },
+      {
+        "label": "rising_action",
+        "start

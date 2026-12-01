@@ -1,0 +1,64 @@
+	1.	Kinematics
+	•	Distance, speed, velocity, and acceleration
+	•	Graphs of motion
+	•	Equations of motion (SUVAT equations)
+	2.	Forces and Motion
+	•	Newton’s Laws of Motion
+	•	Gravitational force
+	•	Frictional forces
+	•	Terminal velocity
+	3.	Energy
+	•	Kinetic energy, potential energy
+	•	Work done and power
+	•	Conservation of energy
+	•	Efficiency
+	4.	Waves
+	•	Properties of waves (frequency, wavelength, amplitude, speed)
+	•	Reflection, refraction, diffraction, and interference
+	•	Sound waves and light waves
+	•	Electromagnetic spectrum
+	5.	Momentum
+	•	Momentum and impulse
+	•	Conservation of momentum in collisions
+	6.	Electricity
+	•	Current, voltage, and resistance
+	•	Ohm’s law
+	•	Series and parallel circuits
+	•	Power and energy in electrical circuits
+	7.	Magnetism
+	•	Magnetic fields and forces
+	•	Electromagnetic induction
+	•	Motors and generators
+	8.	Thermal Physics
+	•	Heat, temperature, and internal energy
+	•	Specific heat capacity
+	•	Latent heat and phase changes
+	•	Thermal expansion and the kinetic theory of gases
+	9.	Atomic Physics
+	•	Structure of the atom
+	•	Isotopes
+	•	Radioactive decay and half-life
+	10.	Matter and Materials
+	•	Properties of solids, liquids, and gases
+	•	Density and pressure
+	•	Young’s modulus and elasticity
+	11.	Circular Motion and Gravity
+	•	Centripetal force
+	•	Gravitational force and orbiting satellites
+	•	Geostationary orbits
+	12.	Electric and Magnetic Fields
+	•	Electric field strength
+	•	Magnetic field around conductors
+	•	Electromagnetic waves
+	13.	Sound and Light
+	•	Reflection and refraction of light
+	•	Lenses and optical instruments
+	•	The Doppler effect
+	14.	Fluid Mechanics
+	•	Buoyancy and Archimedes’ principle
+	•	Flow of liquids and gases
+	•	Bernoulli’s principle
+	15.	Nuclear Physics
+	•	Nuclear reactions
+	•	Fission and fusion
+	•	Nuclear energy

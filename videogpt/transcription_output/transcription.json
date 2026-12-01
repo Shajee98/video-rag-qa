@@ -1,0 +1,270 @@
+{
+    "video_id": "Newtons First and Second Laws",
+    "segments": [
+        {
+            "start": "00:00:00",
+            "end": "00:00:11",
+            "text": " In this video, we're going to look at Isaac Newton's first and second laws of motion,"
+        },
+        {
+            "start": "00:00:11",
+            "end": "00:00:19",
+            "text": " as well as the ideas of circular motion and inertia."
+        },
+        {
+            "start": "00:00:19",
+            "end": "00:00:24",
+            "text": " Newton's first law basically says that A was resultant force is required to change the"
+        },
+        {
+            "start": "00:00:24",
+            "end": "00:00:30",
+            "text": " motion of an object. Or in other words, if there isn't a resultant force, then the"
+        },
+        {
+            "start": "00:00:30",
+            "end": "00:00:39",
+            "text": " object's motion won't change. And this principle works for both stationary and moving objects."
+        },
+        {
+            "start": "00:00:39",
+            "end": "00:00:44",
+            "text": " This means that if the resultant force on a stationary object is zero, or in other words,"
+        },
+        {
+            "start": "00:00:44",
+            "end": "00:00:50",
+            "text": " there is no resultant force, then the object will remain stationary. And if the resultant"
+        },
+        {
+            "start": "00:00:50",
+            "end": "00:00:57",
+            "text": " force on a moving object is zero, then it will carry on moving at the same velocity."
+        },
+        {
+            "start": "00:00:57",
+            "end": "00:01:02",
+            "text": " Because in both cases, there's no resultant force acting on the objects. And so their"
+        },
+        {
+            "start": "00:01:02",
+            "end": "00:01:08",
+            "text": " motion won't change."
+        },
+        {
+            "start": "00:01:08",
+            "end": "00:01:16",
+            "text": " In contrast, Newton's second law says that if a non-zero resultant force acts on an object,"
+        },
+        {
+            "start": "00:01:16",
+            "end": "00:01:22",
+            "text": " then it will cause the object to accelerate. And remember, non-zero just means anything"
+        },
+        {
+            "start": "00:01:22",
+            "end": "00:01:30",
+            "text": " other than zero. For example, if we took this particle and reduced some unbalanced force"
+        },
+        {
+            "start": "00:01:30",
+            "end": "00:01:35",
+            "text": " arrows on it, we can see that there would be a resultant force to the right, because"
+        },
+        {
+            "start": "00:01:35",
+            "end": "00:01:41",
+            "text": " the right arrow was bigger than the left arrow. So this particle would accelerate to the"
+        },
+        {
+            "start": "00:01:41",
+            "end": "00:01:50",
+            "text": " right. Now, the confusing bit here is that depending on the initial motion of the particle,"
+        },
+        {
+            "start": "00:01:50",
+            "end": "00:01:56",
+            "text": " this acceleration to the right could result in five different things happening. For"
+        },
+        {
+            "start": "00:01:56",
+            "end": "00:02:02",
+            "text": " example, if the object started off stationary, then the acceleration would cause it to start"
+        },
+        {
+            "start": "00:02:02",
+            "end": "00:02:08",
+            "text": " moving to the right. And if the object was already moving to the right, then it would"
+        },
+        {
+            "start": "00:02:08",
+            "end": "00:02:15",
+            "text": " cause it to speed up. However, if the object had been traveling to the left, then the"
+        },
+        {
+            "start": "00:02:15",
+            "end": "00:02:20",
+            "text": " rightwards acceleration would cause it to slow down, because it's acting in the opposite"
+        },
+        {
+            "start": "00:02:20",
+            "end": "00:02:26",
+            "text": " direction. And if the object was traveling to the left more slowly, it could cause it"
+        },
+        {
+            "start": "00:02:26",
+            "end": "00:02:32",
+            "text": " to stop moving entirely, because it was slowed down so much."
+        },
+        {
+            "start": "00:02:32",
+            "end": "00:02:38",
+            "text": " The trickiest one to understand is that the acceleration could just result in a change"
+        },
+        {
+            "start": "00:02:38",
+            "end": "00:02:45",
+            "text": " in direction, without any change in speed. This is because acceleration is defined as the"
+        },
+        {
+            "start": "00:02:45",
+            "end": "00:02:53",
+            "text": " change in velocity, divided by the change in time. And as velocity is determined by speed"
+        },
+        {
+            "start": "00:02:53",
+            "end": "00:03:00",
+            "text": " and direction, any change in the direction of the object also changes the velocity. And"
+        },
+        {
+            "start": "00:03:00",
+            "end": "00:03:08",
+            "text": " so it's considered acceleration. We can see this in practice if we look at circular"
+        },
+        {
+            "start": "00:03:08",
+            "end": "00:03:15",
+            "text": " motion, like the orbit of the moon around the earth. Even though the speed of the moon"
+        },
+        {
+            "start": "00:03:15",
+            "end": "00:03:22",
+            "text": " remains constant, we still say that it's accelerating, because its direction is always changing"
+        },
+        {
+            "start": "00:03:22",
+            "end": "00:03:29",
+            "text": " slightly. This happens because the earth's mass exerts a gravitational pull on the moon,"
+        },
+        {
+            "start": "00:03:29",
+            "end": "00:03:36",
+            "text": " which acts perpendicular to the moon's motion. So overall, the moon ends up spinning around"
+        },
+        {
+            "start": "00:03:36",
+            "end": "00:03:43",
+            "text": " the earth with a constantly changing velocity, because the direction is changing, but a constant"
+        },
+        {
+            "start": "00:03:43",
+            "end": "00:03:53",
+            "text": " speed. The other part of Newton's second law is that the size of the resultant force"
+        },
+        {
+            "start": "00:03:53",
+            "end": "00:04:00",
+            "text": " is directly proportional to the acceleration that it causes. For example, if you made"
+        },
+        {
+            "start": "00:04:00",
+            "end": "00:04:05",
+            "text": " the resultant force twice as big, then the acceleration that it causes would also be twice"
+        },
+        {
+            "start": "00:04:05",
+            "end": "00:04:14",
+            "text": " as big. We can see this in the equation f equals ma, which says that the resultant force"
+        },
+        {
+            "start": "00:04:14",
+            "end": "00:04:22",
+            "text": " is equal to the mass of the object multiplied by the acceleration that it causes. So a particle"
+        },
+        {
+            "start": "00:04:22",
+            "end": "00:04:29",
+            "text": " from earlier had a mass of 0.25 kilos and was acted on by a force to the left of 30"
+        },
+        {
+            "start": "00:04:29",
+            "end": "00:04:36",
+            "text": " Newton's and a force to the right of 42 Newton's. Then we could use this information to"
+        },
+        {
+            "start": "00:04:36",
+            "end": "00:04:44",
+            "text": " work out its acceleration. First, we had to need to find the resultant force, which would"
+        },
+        {
+            "start": "00:04:44",
+            "end": "00:04:54",
+            "text": " be 42 minus 30. So 12 Newton's to the right. Then we had to rearrange our equation to get"
+        },
+        {
+            "start": "00:04:54",
+            "end": "00:05:03",
+            "text": " a force over mass equals acceleration and plugging our values to give 12 Newton's over 0.25 kilos"
+        },
+        {
+            "start": "00:05:03",
+            "end": "00:05:14",
+            "text": " to get an acceleration of 48 meters per second squared. The last thing we need to cover is the"
+        },
+        {
+            "start": "00:05:14",
+            "end": "00:05:22",
+            "text": " idea of inertia, which is the tendency for the motion of an object to remain unchanged. It's"
+        },
+        {
+            "start": "00:05:22",
+            "end": "00:05:30",
+            "text": " basically just Newton's first law, namely that unless axed on by resultant force, objects at rest"
+        },
+        {
+            "start": "00:05:30",
+            "end": "00:05:40",
+            "text": " will stay at rest, and objects in motion will stay in motion. Meanwhile, an object's inertial mass"
+        },
+        {
+            "start": "00:05:40",
+            "end": "00:05:48",
+            "text": " measures how difficult it is to change in object's velocity and we find it by dividing force by"
+        },
+        {
+            "start": "00:05:48",
+            "end": "00:05:56",
+            "text": " acceleration, which is just the equation from Newton's second law again. So basically a large mass,"
+        },
+        {
+            "start": "00:05:56",
+            "end": "00:06:02",
+            "text": " like the moon, will have a lot of inertia, so we'll require a really big force to change"
+        },
+        {
+            "start": "00:06:02",
+            "end": "00:06:07",
+            "text": " its velocity. And even then, the acceleration will probably be quite small."
+        },
+        {
+            "start": "00:06:12",
+            "end": "00:06:17",
+            "text": " Anyway, that's everything for this video. So if you enjoyed it, then try checking out some of our"
+        },
+        {
+            "start": "00:06:17",
+            "end": "00:06:19",
+            "text": " other physics videos, and we'll see you next time."
+        }
+    ]
+}
